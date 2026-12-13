@@ -1,0 +1,10 @@
+{
+  "completed": 381,
+  "total": 381,
+  "last_file": {
+    "path": "Gemma-4-12B-it/source/model.safetensors",
+    "bytes": 23919549408,
+    "sha256": "5a84cb313260ac447237b890387116dfa8682e49a6b44bc585ae8353abbff18d",
+    "status": "verified-existing"
+  }
+}
